@@ -1,7 +1,7 @@
 # Log Analyzer Tool
 
 ## 📌 Project URL
-https://roadmap.sh/projects/log-analyzer
+https://roadmap.sh/projects/nginx-log-analyser
 
 ## 📖 Description
 This project is a simple shell script that analyzes Nginx access logs and provides useful insights.
